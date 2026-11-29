@@ -1,2 +1,6 @@
+# Persistent folder
 /data
+# Do not ignore plugins
+/data/plugins/*.jar
+
 .idea
