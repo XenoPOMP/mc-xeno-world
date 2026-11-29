@@ -1,6 +1,9 @@
+# Do not ignore plugins
+!data/plugins/*.jar
+# Do not ignore important configs
+!data/server.properties
+
 # Persistent folder
 /data
-# Do not ignore plugins
-!/data/plugins/*.jar
 
 .idea
