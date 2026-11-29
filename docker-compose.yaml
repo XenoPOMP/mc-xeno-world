@@ -9,7 +9,7 @@ services:
         - MC_VERSION=26.3
         - JDK_VERSION=25
         - EULA=true
-        - JAVA_ARGS=-Xms2G -Xmx2G -XX:+UseG1GC
+        - JAVA_ARGS=-Xms2G -Xmx4G -XX:+UseG1GC
     container_name: mc-server
     restart: unless-stopped
     ports:
